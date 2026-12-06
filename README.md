@@ -42,7 +42,7 @@ indra checkout main
 
 ## Branching: The Key Feature
 
-Most memory systems are linear. Indra is git-like:
+Indra is git-like:
 
 ```bash
 # Before exploring a risky approach
@@ -167,14 +167,16 @@ async fn main() -> anyhow::Result<()> {
 
 ## How It Compares
 
-| Feature | Indra | Other Memory Systems |
-|---------|-------|---------------------|
-| **Branching** | ✅ Full git-like branches | ❌ Linear only |
-| **Diff/Compare** | ✅ Any two points | ❌ Not available |
-| **History** | ✅ Full commit history | ❌ Current state only |
-| **Semantic Search** | ✅ Local HF models | Varies |
-| **Storage** | ✅ Single portable file | Multi-file |
-| **Visualization** | ✅ 3D via IndraDB | ❌ Not available |
+The table below compares Indra's capabilities against what most memory stores do not provide. Claims are descriptive of Indra's own design, not independent benchmarks or third-party measurements.
+
+| Feature | Indra | What most memory stores do |
+|---------|-------|---------------------------|
+| **Branching** | Git-like branches, full history | Linear only (no branches) |
+| **Diff/Compare** | Compare any two points | Not available |
+| **History** | Full commit history | Current state only |
+| **Semantic Search** | Local HF models | Varies |
+| **Storage** | Single portable file | Multi-file |
+| **Visualization** | Via IndraDB | Not built in |
 
 ## Architecture
 
